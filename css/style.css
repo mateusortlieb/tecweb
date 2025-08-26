@@ -1,0 +1,10 @@
+body {
+    margin: 0 auto;
+    background-color: rgb(83, 83, 118);
+    height: 200px;
+}
+footer {
+    margin: 0 auto;
+    background-color: rgb(57, 57, 137);
+    color: antiquewhite;
+}
